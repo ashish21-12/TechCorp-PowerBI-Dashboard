@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # TechCorp – Project & Task Insight Dashboard
 
 A Power BI portfolio project exploring project delivery, task execution, employee allocation, performance reviews, budgets, and milestones using a multi-table TechCorp practice dataset.
@@ -80,3 +81,7 @@ TechCorp-PowerBI-Dashboard/
 ## Data and interpretation notes
 
 This is a practice/portfolio dataset. Findings should be interpreted as analysis of the supplied dataset, not as verified results from a real organization. Confirm KPI definitions, relationships, and filter behavior in the final PBIX before treating displayed values as validated business outcomes.
+=======
+# TechCorp-PowerBI-Dashboard
+Interactive Power BI dashboard for project management, task tracking, employee utilization and performance analytics.
+>>>>>>> 63a7c1462fe316267d011380c829ecf30254dd1f
